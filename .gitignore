@@ -6,3 +6,6 @@ seed
 .vercel
 staging.vercel
 production.vercel
+apps/muscle-explorer/node_modules
+apps/muscle-explorer/dist
+apps/muscle-explorer/.env.local
